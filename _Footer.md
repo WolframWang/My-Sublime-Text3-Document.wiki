@@ -1,1 +1,1 @@
- [readme](https://github.com/WolframWang/My-Sublime-Text3-Document)=_Footer
+ [Document](https://github.com/WolframWang/My-Sublime-Text3-Document/blob/master/Sublime-Text3-Document.md)
