@@ -8,8 +8,8 @@ Welcome to the My-Sublime-Text3-Document wiki!
 
 ## Migration Guide
 
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher)
+* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher)
 
 ## Communication
 
