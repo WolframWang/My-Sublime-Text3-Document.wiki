@@ -1,6 +1,6 @@
 Welcome to the My-Sublime-Text3-Document wiki!
 ## Getting Started
-
+http//www.baidu.com;[qq]
 * [Getting Started with Kingfisher]
     * [Install Kingfisher]
     * [Cheat Sheet]
