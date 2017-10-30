@@ -2,7 +2,7 @@
 *Welcome to the My-Sublime-Text3-Document wiki ！*
 
 
-image::http://image.baidu.com[sublime]
+
 
   
 
