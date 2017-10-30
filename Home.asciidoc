@@ -1,6 +1,7 @@
-Welcome to the My-Sublime-Text3-Document wiki!
-### qq
+Welcome to the My-Sublime-Text3-Document wiki
 
-http://www.baidu.com[baidu]
+**## 
+
+https://github.com/WolframWang/My-Sublime-Text3-Document[My-Sublime-Text3-Document]
 
 
